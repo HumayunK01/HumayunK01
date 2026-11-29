@@ -1,22 +1,22 @@
 {
   "username": "HumayunK01",
-  "generated_at": "2026-11-28T15:36:32Z",
+  "generated_at": "2026-11-29T15:37:52Z",
   "range": {
-    "start": "2025-11-23",
-    "end": "2026-11-28"
+    "start": "2025-11-30",
+    "end": "2026-11-29"
   },
-  "total_contributions": 1785,
-  "active_days": 220,
+  "total_contributions": 1767,
+  "active_days": 218,
   "avg_per_active_day": 8.1,
   "current_streak": {
-    "length": 53,
+    "length": 54,
     "start": "2026-10-06",
-    "end": "2026-11-27"
+    "end": "2026-11-28"
   },
   "longest_streak": {
-    "length": 53,
+    "length": 54,
     "start": "2026-10-06",
-    "end": "2026-11-27"
+    "end": "2026-11-28"
   },
   "best_day": {
     "date": "2026-05-21",
@@ -25,7 +25,7 @@
   "monthly": [
     {
       "month": "2025-11",
-      "total": 26
+      "total": 7
     },
     {
       "month": "2025-12",
@@ -73,45 +73,10 @@
     },
     {
       "month": "2026-11",
-      "total": 52
+      "total": 53
     }
   ],
   "days": [
-    {
-      "date": "2025-11-23",
-      "count": 2,
-      "level": 1
-    },
-    {
-      "date": "2025-11-24",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-25",
-      "count": 16,
-      "level": 2
-    },
-    {
-      "date": "2025-11-26",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-27",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-28",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-29",
-      "count": 1,
-      "level": 1
-    },
     {
       "date": "2025-11-30",
       "count": 7,
@@ -1929,6 +1894,11 @@
     },
     {
       "date": "2026-11-28",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2026-11-29",
       "count": 0,
       "level": 0
     }
